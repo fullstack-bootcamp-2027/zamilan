@@ -1,0 +1,151 @@
+body{
+    margin: 0;
+    box-sizing: border-box;
+}
+.container{
+    display: grid;
+    grid-template-rows: 3rem 100vh;
+    grid-template-columns: 1fr 5fr;
+    grid-template-areas: 
+    "header header"
+    "menu   contents"
+    ;
+
+    background-color: antiquewhite;
+    margin-bottom: 0;
+    height: 100vh;
+}
+
+.container > .header {
+    display: flex;
+    grid-area: header;
+    background-color: aquamarine;
+}
+.container > .menu {
+    grid: menu;
+    height: 100vh;
+    background-color: azure;
+
+}
+.container > .features {
+    grid: contents;
+}
+.header {
+    display: flex;
+}
+
+ .first, .middle, .last {
+    flex: 0.5;
+    border: 2px solid black;
+}
+.middle {
+    flex: 0.5 100px;
+}
+.header > .first {
+    display: flex;
+    justify-content: flex-start;
+}
+#search-bar {
+    position: relative;
+    width: 100%;
+}
+#site-search {
+    width: 100%;
+    height: 100%;
+    border-radius: 1rem;
+}
+#search-bar input {
+    padding: 10px 20px;
+    border: 1px solid grey;
+}
+#search-bar button {
+    position: absolute;
+    right: 0;
+    border-radius: 1rem;
+}
+.header > .last {
+    display: flex;
+    justify-content: flex-end;
+}
+.menu:first-child {
+    background-color: aqua;
+}
+.menu .side-bar {
+    border: 2px solid rgb(250, 18, 18);
+}
+.side-bar ul{
+    display: flex;
+    flex-direction: column;
+
+    list-style: none;
+    height: 100vh;
+    padding: 10px 10px 10px 10px;
+    margin: 0;
+}
+.side-bar a {
+    display: block;
+    text-align: center;
+     
+    background-color: grey;
+    padding: 0.75rem 1rem;
+    width: auto;
+    text-decoration: none;
+    padding-left: 0;
+    border-radius: 0.5rem;
+}
+.main-bar ul {
+    display: flex;
+    flex-direction: row;
+
+    list-style: none;
+    gap: 5px;
+}
+.main-bar a {
+    display: block;
+    text-align: center;
+
+    padding: 0.75rem 1rem;
+    border: 1px solid black;
+    text-decoration: none;
+    border-radius: 0.5rem;
+}
+
+.front {
+    display: grid;
+    grid-template-rows:1fr 1fr 1fr  ;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 5px;
+
+    margin-inline: 30px;
+    
+}
+.yt-cards {
+    display: grid;
+    grid-template-rows:2fr 1fr ;
+
+    border: 1px solid black;
+    min-width: 298px;
+    height: auto;
+    padding: 0;
+    border-radius: 0.5rem;
+}
+.thumbnail {
+    position: relative;
+}
+ .thumbnail img {
+    display: block;
+    width:100%;
+    height:100%;
+    aspect-ratio: 16 / 9
+ }
+ time {
+    position: absolute;
+ }
+ .caption {
+    display: grid;
+    grid-template-columns:0.5fr 3fr ;
+ }
+ .logo {
+    border: 1px solid black;
+    border-radius: 1rem;
+ }
